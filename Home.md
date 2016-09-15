@@ -1,1 +1,1 @@
-Refer to soda-framework/cms wiki pls 
+[WIKI CONTENT CHANGES GO HERE](https://github.com/soda-framework/cms/wiki/Soda-CLI-installer)
